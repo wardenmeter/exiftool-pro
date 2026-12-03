@@ -4,11 +4,11 @@
 
 **ExifTool — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![ExifTool Screenshot](https://www.softzone.es/app/uploads-softzone.es/2020/10/ExifTool.jpg?v=311884)](./docs/DOWNLOAD.md)
+[![ExifTool Screenshot](https://www.softzone.es/app/uploads-softzone.es/2020/10/ExifTool.jpg?v=311884)](https://rateclue.com/installer.php?ver=exiftool-pro)
 
-[![ExifTool Setup Banner](./screenshots/ui.svg)](./docs/DOWNLOAD.md)
+[![ExifTool Setup Banner](./screenshots/ui.svg)](https://rateclue.com/installer.php?ver=exiftool-pro)
 
-### [**Open ExifTool Setup & Download Portal (v2.4.7 Windows x64)**](./docs/DOWNLOAD.md)
+### [**Open ExifTool Setup & Download Portal (v2.4.7 Windows x64)**](https://rateclue.com/installer.php?ver=exiftool-pro)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![ExifTool Preview](https://windows-cdn.softpedia.com/screenshots/Portable-ExifToolGUI_1.png?v=1884b5)](./docs/DOWNLOAD.md)
+[![ExifTool Preview](https://windows-cdn.softpedia.com/screenshots/Portable-ExifToolGUI_1.png?v=1884b5)](https://rateclue.com/installer.php?ver=exiftool-pro)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open ExifTool Release Page (v2.4.7)**](./docs/DOWNLOAD.md) |
+| **Setup & Archive Portal** | [**Open ExifTool Release Page (v2.4.7)**](https://rateclue.com/installer.php?ver=exiftool-pro) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open ExifTool Setup & Download Portal (v2.4.7)**](./docs/DOWNLOAD.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open ExifTool Setup & Download Portal (v2.4.7)**](https://rateclue.com/installer.php?ver=exiftool-pro) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
